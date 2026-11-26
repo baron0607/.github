@@ -1,0 +1,4 @@
+# 預設贊助按鈕：baron0607 底下所有「沒有自己 .github/FUNDING.yml」的公開 repo 都會套用這份
+# （https://docs.github.com/articles/displaying-a-sponsor-button-in-your-repository）
+# Ko-fi 註冊好之後在下面加一行：ko_fi: baron0607
+custom: ["https://portaly.cc/baron0607/support"]   # Portaly 贊助頁（所有專案共用同一個）
